@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-cb-blue: #3B82F6;
+  --color-cb-blue-hover: #2F68C5;
+  --color-cb-blue-subtle: #EBF2FE;
+  --color-cb-blue-50: #EBF2FE;
+  --color-cb-blue-100: #D8E6FD;
+  --color-cb-blue-200: #B1CDFB;
+  --color-cb-purple: #6F53C1;
+  --color-cb-indigo: #3F4C78;
+  --color-cb-navy: #181830;
+  --color-cb-white: #FFFFFF;
+  --color-cb-surface: #F5F9FF;
+  --color-cb-border: #E4E8EB;
+  --color-cb-border-hover: #D1D7DC;
+  --color-cb-text: #1C1D1F;
+  --color-cb-text-muted: #9DA3A7;
+  --color-cb-grey-100: #F7F9FA;
+  --color-cb-grey-200: #E4E8EB;
+  --color-cb-grey-400: #9DA3A7;
+  --color-cb-grey-500: #54585B;
+  --color-cb-grey-700: #2D2F31;
+  --color-cb-grey-800: #1C1D1F;
+
+  --font-manrope: 'Manrope', sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 26px;
+  letter-spacing: -0.02em;
+  color: #1C1D1F;
+  background: #FFFFFF;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+h1 { font-size: 36px; font-weight: 600; line-height: 1.2; margin: 0; }
+h2 { font-size: 32px; font-weight: 600; line-height: 1.2; margin: 0; }
+h3 { font-size: 24px; font-weight: 600; line-height: 1.3; margin: 0; }
+h4 { font-size: 20px; font-weight: 500; line-height: 1.4; margin: 0; }
+p  { margin: 0; }
